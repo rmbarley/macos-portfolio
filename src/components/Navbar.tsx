@@ -18,7 +18,7 @@ export function Navbar() {
       <div>
         <ul>
           {navIcons.map(({ id, img }) => (
-            <img src={img} className="icon-hover" alt={`icon-${id}`} />
+            <img src={img} className="icon-hover" key={id} alt={`icon-${id}`} />
           ))}
         </ul>
         <time>{dayjs().format("ddd MMM D h:mm A")}</time>
